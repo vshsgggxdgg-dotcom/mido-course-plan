@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كورس ميدو — مالتي ميديا ديزاينر</title>
+<meta name="description" content="خطة كورس ميدو للمالتي ميديا ديزاين: خمسة أيام، المراحل والتسكات، هدف ومخرج ومعيار قبول لكل تسك، مع متابعة التشيك بوينتس والتقدم.">
+<meta name="theme-color" content="#f4efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="rail" id="rail">
+  <div class="rail-inner">
+    <div class="rail-main">
+      <div class="rail-figure">
+        <span class="rail-pct" id="overallPct">0%</span>
+        <span class="rail-cap">التقدم</span>
+      </div>
+      <div class="rail-bars">
+        <div class="bar"><i id="overallBar"></i></div>
+        <p class="rail-sub" id="cpCount">0 من 0 تشيك بوينت</p>
+      </div>
+      <button class="reset" id="reset" type="button">تصفير</button>
+    </div>
+    <p class="rail-note" id="railNote">التقدم بيتحفظ على الجهاز اللي بتفتح منه.</p>
+  </div>
+</div>
+
+<header class="masthead">
+  <p class="kicker" id="courseKicker"></p>
+  <h1 id="courseTitle"></h1>
+  <p class="subtitle" id="courseSub"></p>
+  <p class="lead" id="courseLead"></p>
+  <ul class="stats" id="stats"></ul>
+</header>
+
+<section class="block">
+  <h2 class="block-title">قواعد الكورس</h2>
+  <ol class="rules" id="rules"></ol>
+</section>
+
+<section class="block">
+  <h2 class="block-title">إيقاع اليوم</h2>
+  <table class="sched">
+    <tbody id="schedBody"></tbody>
+  </table>
+</section>
+
+<section class="block">
+  <h2 class="block-title">خريطة المهارات</h2>
+  <ul class="skills" id="skills"></ul>
+  <p class="block-note" id="skillsNote"></p>
+</section>
+
+<main class="days" id="days"></main>
+
+<footer class="foot">
+  <p class="foot-strong">إزاي بتشتغل؟</p>
+  <p>كل تسك ليه تشيك بوينت. علّم عليه لما المخرج يطابق معيار القبول، وتشيك بوينت اليوم بيتفتح لما كل تسكات اليوم تتعلّم. اليوم اللي بعده ما بيفتحش قبل تشيك بوينت اللي قبله.</p>
+  <p class="foot-note">التقدم بيتحفظ في المتصفح على الجهاز اللي بتفتح منه، مش على سيرفر.</p>
+</footer>
+
+<noscript><p style="max-width:960px;margin:0 auto;padding:0 22px 40px;font-size:15px">الصفحة محتاجة جافاسكريبت عشان تعرض التسكات وتحفظ تقدمك.</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
